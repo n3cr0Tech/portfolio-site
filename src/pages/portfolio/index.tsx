@@ -92,9 +92,9 @@ export default function PortfolioPage() {
 
   const getCurrentPage = () => {
     if (activeLink == "passionProjects") {
-      return <ProjectCard projectCards={getPersonalProjectsCardData()}></ProjectCard>
+      return <ProjectCard key={activeLink} projectCards={getPersonalProjectsCardData()}></ProjectCard>
     } else {
-      return <ProjectCard projectCards={getWorkProjectCardsData()}></ProjectCard>
+      return <ProjectCard key={activeLink} projectCards={getWorkProjectCardsData()}></ProjectCard>
     }
   }
 
